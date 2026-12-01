@@ -12,6 +12,12 @@ Changelog
 
 Renamed 【RightMenu Master】 to 【Menuist】
 
+## [v4.13.1](https://github.com/jaywcjlove/rightmenu-master/releases/tag/v4.13.1)
+
+1. fix: fix progress bar animations for delete and cut operations.
+2. fix: correct menu description.
+3. fix: stop the quick menu window from blocking window drags.
+
 ## [v4.13.0](https://github.com/jaywcjlove/rightmenu-master/releases/tag/v4.13.0)
 
 1. feat: Show delete progress and allow cancellation.

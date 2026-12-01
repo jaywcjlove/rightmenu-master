@@ -12,6 +12,12 @@
 
 【RightMenu Master】更名为【Menuist】
 
+## [v4.13.1](https://github.com/jaywcjlove/rightmenu-master/releases/tag/v4.13.1)
+
+1. fix: 修复删除和剪切操作的进度条动画异常。
+2. fix: 修正菜单描述错误。
+3. fix: 修复快捷菜单窗口阻止窗口拖动的问题。
+
 ## [v4.13.0](https://github.com/jaywcjlove/rightmenu-master/releases/tag/v4.13.0)
 
 1. feat: 显示删除进度，并支持取消操作。
